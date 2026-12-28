@@ -6,15 +6,23 @@ Supplementary videos of a paper submitted to *Combust. Flame*. The source code w
 
 DC denotes the detailed-chemistry data.
 
-**Video 1.** Forced ignition in counterflow. Temperature $T$, $Y_{\mathrm{H_2}}$, $Y_{\mathrm{OH}}$ and heat release rate $\dot{\omega}_h$ (rows) at the five test conditions $\boldsymbol{\vartheta}_{\mathrm{test}}^{(1)}$ to $\boldsymbol{\vartheta}_{\mathrm{test}}^{(5)}$ (columns) from $t_1=0.01$ ms to $t_{180}=1.80$ ms. In each panel, the upper half shows the DC and the lower half the FM-ROM.
+**Video 1.** Forced ignition in counterflow. Temperature $`T`$, $`Y_{\mathrm{H_2}}`$, $`Y_{\mathrm{OH}}`$ and heat release rate $`\dot{\omega}_h`$ (rows) at the five test conditions $`\boldsymbol{\vartheta}_{\mathrm{test}}^{(1)}`$ to $`\boldsymbol{\vartheta}_{\mathrm{test}}^{(5)}`$ (columns) from $`t_1=0.01`$ ms to $`t_{180}=1.80`$ ms. In each panel, the upper half shows the DC and the lower half the FM-ROM.
 
 <!-- paste the user-attachments link of FM-ROM_ign.mp4 here -->
 
+https://github.com/user-attachments/assets/8918db9f-dc69-470c-b7ea-677d2caf637b
+
+
+
 Download: [videos/FM-ROM_ign.mp4](videos/FM-ROM_ign.mp4)
 
-**Video 2.** Lifted hydrogen jet flame. Temperature $T$, $Y_{\mathrm{H_2O}}$, $Y_{\mathrm{H_2}}$ and $Y_{\mathrm{OH}}$ (rows) from the DC (left) and the FM-ROM (right) at the test condition $\mathrm{Re}=8000$ from $t=0$ to 1 ms.
+**Video 2.** Lifted hydrogen jet flame. Temperature $`T`$, $`Y_{\mathrm{H_2O}}`$, $`Y_{\mathrm{H_2}}`$ and $`Y_{\mathrm{OH}}`$ (rows) from the DC (left) and the FM-ROM (right) at the test condition $`\mathrm{Re}=8000`$ from $`t=0`$ to 1 ms.
 
 <!-- paste the user-attachments link of FM-ROM_jet.mp4 here -->
+
+https://github.com/user-attachments/assets/268d3b72-7bf0-4a4c-a1de-aefd3bdc44d2
+
+
 
 Download: [videos/FM-ROM_jet.mp4](videos/FM-ROM_jet.mp4)
 
